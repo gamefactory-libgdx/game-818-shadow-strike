@@ -1,0 +1,70 @@
+{
+  "archetype": "laser-dodge",
+  "selection": {
+    "sprites/character": {
+      "pack": "robot-pack",
+      "source": "kenney",
+      "path": "characters/sci-fi/robot-pack",
+      "type": "character",
+      "theme": [
+        "sci-fi"
+      ],
+      "png_count": 52
+    },
+    "sprites/tileset": {
+      "pack": "free-pirate-bay-tileset-pixel-art-for-cyberpunk",
+      "source": "craftpix",
+      "path": "tilesets/side/ocean/free-pirate-bay-tileset-pixel-art-for-cyberpunk",
+      "type": "tileset",
+      "theme": [
+        "ocean",
+        "pirate",
+        "sci-fi"
+      ],
+      "png_count": 62
+    },
+    "sprites/ui": {
+      "pack": "rune-pack",
+      "source": "kenney",
+      "path": "ui/platformer/rune-pack",
+      "type": "ui",
+      "theme": [
+        "platformer"
+      ],
+      "png_count": 648
+    },
+    "backgrounds/menu": {
+      "pack": "craftpix-space-shooter-creation-kit-pixel-art-backgrounds",
+      "source": "craftpix",
+      "path": "enemies/space/craftpix-space-shooter-creation-kit-pixel-art",
+      "type": "background",
+      "theme": [
+        "space",
+        "sci-fi"
+      ],
+      "png_count": 124
+    },
+    "backgrounds/game": {
+      "pack": "free-cyberpunk-overlay-effects-for-platformer-game",
+      "source": "craftpix",
+      "path": "tilesets/side/sci-fi/free-cyberpunk-overlay-effects-for-platformer-game",
+      "type": "background",
+      "theme": [
+        "sci-fi",
+        "platformer"
+      ],
+      "png_count": 30
+    }
+  },
+  "buttons": {
+    "color": "Blue",
+    "files": [
+      "button_rectangle_depth_gradient.png",
+      "button_rectangle_depth_flat.png",
+      "button_round_depth_gradient.png",
+      "button_round_depth_flat.png",
+      "star.png",
+      "star_outline.png"
+    ]
+  }
+}
